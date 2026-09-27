@@ -1,6 +1,11 @@
+# gpt_stream, sor_feature ve ses_feature artik onceden derlenmis .mpy
+# olarak geliyor: cihazda derlemek 90 KB'tan fazla gecici bellek istiyor
+# ve GPT ekrani "GPT HATASI" ile acilamiyordu (olculdu). .py adlari eski
+# paketlerle uyum icin listede kaliyor.
 _ALLOWED_FILES = (
     "main.py", "clock_app.mpy", "gpt_stream.py", "sor_feature.py",
     "ses_feature.py", "ota_feature.py", "ota_release.txt", "ca_roots.der",
+    "gpt_stream.mpy", "sor_feature.mpy", "ses_feature.mpy",
 )
 _OTA_URL_FILE = "ota_url.txt"
 
@@ -15,7 +20,7 @@ _REQUIRED = (
     "tls_connect", "https_get", "log_error", "machine_reset",
     "OTA_RELEASE_FILE", "OTA_MANIFEST_URL", "OTA_MAX_BYTES", "APP_VERSION",
     "WIDTH", "BG", "FG", "GREEN", "RED", "GRAY", "DARKGRAY", "WHITE",
-    "BLACK", "CYAN", "AMBER", "TITLE_COL", "_PI",
+    "BLACK", "CYAN", "AMBER", "TITLE_COL", "_PI", "_ota_version_parts",
 )
 
 
@@ -393,7 +398,12 @@ def run_ota_update():
         show_status_screen(to_screen_text(err)[:48], RED)
         time.sleep_ms(2000)
         return
-    if manifest["release_id"] == _local_release():
+    # Sunucudaki surum cihazdakinden yeni degilse (esit ya da ESKI)
+    # kurulmaz: kod USB'den yuklenip ota_release.txt eski kalinca eski
+    # surum "guncelleme" gibi sunuluyor ve yeni kodu geri aliyordu.
+    if (manifest["release_id"] == _local_release() or
+            _ota_version_parts(manifest["version"]) <=
+            _ota_version_parts(APP_VERSION)):
         show_status_screen("KOD GUNCEL: v" + APP_VERSION, GREEN)
         time.sleep_ms(1400)
         return

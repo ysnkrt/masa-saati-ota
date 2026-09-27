@@ -1,41 +1,41 @@
 {
-  "version": "1.0.87",
-  "release_id": "20260924-hizli-ekran",
+  "version": "1.0.88",
+  "release_id": "20260927-butun-ligler",
   "files": [
     {
       "path": "main.py",
       "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/main.py",
-      "sha256": "668508b96bbf84139c982d4adeeb40a62c86e1eec2fadeb14e7671eadad1df7e"
+      "sha256": "998412102ae519462174aff4db7a46c3077703f039c10536c2b99db3f3c3c2d2"
     },
     {
       "path": "clock_app.mpy",
       "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/clock_app.mpy",
-      "sha256": "a3d06f68c2a53c26a959d14451618d7cf7025e954f2be111fc1245d307f0d041"
+      "sha256": "2bfc4eb648d081c4da2639d32f7144aada5480a6538255cb85bb12d42ceaefbf"
     },
     {
-      "path": "gpt_stream.py",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/gpt_stream.py",
-      "sha256": "77d7f8017c59fc65d47e5a2b6943ce0a83720d7cd5b62bfbc8fdc9808b52c9d3"
+      "path": "gpt_stream.mpy",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/gpt_stream.mpy",
+      "sha256": "4740f8b062cc32daba771dd88dcde6ea16a57acc9c0089301d054ea2c1e229e9"
     },
     {
-      "path": "sor_feature.py",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/sor_feature.py",
-      "sha256": "c21dacc0e8e7e925b65e3794f1c961f91fd2ed0f122a9ed7dfe5f681b8104642"
+      "path": "sor_feature.mpy",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/sor_feature.mpy",
+      "sha256": "b50765464b79c31da31766d0725205a92af6c99ddc851f431606a40d5a3d2d3b"
     },
     {
-      "path": "ses_feature.py",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/ses_feature.py",
-      "sha256": "a22768165adfb8b21f5a23e0f8e05d2e475a010f2bfeea5aa769b3fcd1fdfa17"
+      "path": "ses_feature.mpy",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/ses_feature.mpy",
+      "sha256": "4878ebf6c8e77132171bf3708cf8da0d07bbdebcdbad247078e74c0c6671fd60"
     },
     {
       "path": "ota_feature.py",
       "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/ota_feature.py",
-      "sha256": "4ed294c2ea45ccd28be9b6b3fd53537b348de1c6dd009dd3d4b9b80ee90966b7"
+      "sha256": "476ada8ef17a72eb3e37737663eb0e6853df9db24c786f0c0b25a0dba5e7da6a"
     },
     {
       "path": "ota_release.txt",
       "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/ota_release.txt",
-      "sha256": "afc623dc00fff5183df6997036fed076e3258683e56576ee5b3d2f98eb14fdf7"
+      "sha256": "a1f57cea40be4bd449beaa65b82d4000fc9e739c41f0172157513ecdb440fb76"
     },
     {
       "path": "ca_roots.der",
@@ -44,7 +44,8 @@
     }
   ],
   "notes": [
-    "Pano ve buyuk saat ekrani 4-6 kat daha hizli aciliyor",
-    "Yazi cizimi hizlandi"
+    "15 lig canli mac ve GPT mac cevaplari",
+    "Saniye artik atlamiyor (ikinci cekirdek)",
+    "GPT HATASI duzeldi, Klasik kalinlasti"
   ]
 }

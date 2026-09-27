@@ -11,7 +11,13 @@ _OTA_BOOTING = "ota_booting.txt"
 _OTA_FILES = (
     "main.py", "clock_app.mpy", "gpt_stream.py", "sor_feature.py",
     "ses_feature.py", "ota_feature.py", "ota_release.txt", "ca_roots.der",
+    "gpt_stream.mpy", "sor_feature.mpy", "ses_feature.mpy",
 )
+# Onceden derlenmis gelen moduller. Ayni adla .py de varsa .mpy'yi
+# golgeler (MicroPython once .py'ye bakar) ve cihaz her acilista 90 KB'tan
+# fazla gecici bellekle derlemeye calisir -- GPT ekrani bu yuzden
+# "GPT HATASI" veriyordu.
+_MPY_MODULLER = ("gpt_stream", "sor_feature", "ses_feature")
 
 # Acilis hata sayaci. clock_app bir sure sorunsuz calisinca siliniyor;
 # sinira gelirse uygulama hic baslatilmaz -- REPL acik kalir, USB'den
@@ -140,12 +146,22 @@ else:
                 pass
         except Exception:
             pass
-        for _name in ("gpt_stream", "sor_feature", "ota_feature"):
-            try:
-                os.stat(_name + ".py")
-                os.remove(_name + ".mpy")
-            except Exception:
-                pass
+        # .mpy geldiyse eski .py kaldirilir. OTA deneme acilisinda silinmez,
+        # yedege alinir: acilis basarisiz olursa _restore_ota_backup onu
+        # geri koyar ve eski surum eski .py ile calisir.
+        for _name in _MPY_MODULLER:
+            if _exists(_name + ".mpy") and _exists(_name + ".py"):
+                if _ota_trial_boot:
+                    _remove(".bak_" + _name + ".py")
+                    try:
+                        os.rename(_name + ".py", ".bak_" + _name + ".py")
+                    except Exception:
+                        _remove(_name + ".py")
+                else:
+                    _remove(_name + ".py")
+        # ota_feature hala .py; eski bir .mpy kalmissa onu golgelemesin.
+        if _exists("ota_feature.py"):
+            _remove("ota_feature.mpy")
         import clock_app
         clock_app.run_clock()
     except KeyboardInterrupt:
