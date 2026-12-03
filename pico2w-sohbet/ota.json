@@ -1,40 +1,40 @@
 {
-  "version": "1.0.109",
-  "release_id": "20261203-sinyal-koprusu",
+  "version": "1.0.110",
+  "release_id": "20261203-kapsul-saniye-izi",
   "requires": "Pico 2 W / frozen sohbet 1.0.106",
-  "notes": [
-    "Saat güncelleme ararken sinyal gidip gelir.",
-    "Sürüm notları kaydırmadan okunur.",
-    "İndirme, doğrulama ve kurulum ayrı görünür."
-  ],
   "titles": [
-    "Sinyal Köprüsü",
-    "Tek ekranda yenilikler",
-    "Canlı kurulum"
+    "Yuvarlak seçim şeridi",
+    "Canlı saniye izi",
+    "Daha hafif indirme"
+  ],
+  "notes": [
+    "Tek kapsül, seçili yazı tipi ve dört komşu.",
+    "İz geriye uzar, durunca kuyruktan silinir.",
+    "Yer kontrolü ve RAM için yeniden deneme."
   ],
   "icons": [
-    "signal",
     "list",
+    "signal",
     "download"
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-sinyal-koprusu/clock_app.mpy",
-      "sha256": "ada3dc49bf2211ce508059a9b370db0e7e3ec28598849b051e84d30ed8691115",
-      "size": 20326
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-kapsul-saniye-izi/clock_app.mpy",
+      "sha256": "d966186213554922351d8e2f8aa4b8216cddc1f21e0510ebb00d0c84fe672bd9",
+      "size": 30645
     },
     {
       "path": "ota_feature.py",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-sinyal-koprusu/ota_feature.py",
-      "sha256": "994aa44e95ebb77a003a8a5b4ef33a13c9ac9968e45300a6b6a22a482e751bb6",
-      "size": 17197
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-kapsul-saniye-izi/ota_feature.py",
+      "sha256": "56c2c83d34f597999cdf84f9a5a2630f519435662f840b84e2a8ed2bf68cf74d",
+      "size": 232
     },
     {
       "path": "ota_release.txt",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-sinyal-koprusu/ota_release.txt",
-      "sha256": "5121ccd78ad121fa744319b603e9a518c53ddffd8c492d6057f91810916633ee",
-      "size": 24
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-kapsul-saniye-izi/ota_release.txt",
+      "sha256": "800ab6e4ac5aef170f6eee1af6d9c123595c36b896dde38473c90efccf5c28d2",
+      "size": 27
     }
   ]
 }
