@@ -1,21 +1,21 @@
 {
-  "version": "1.0.107",
-  "release_id": "20261203-bildirim-emoji-karo",
+  "version": "1.0.108",
+  "release_id": "20261203-saat-carklari",
   "requires": "Pico 2 W / frozen sohbet 1.0.106",
   "notes": [
-    "Bildirim listesi: bellek yüzünden panoya dönüş düzeltildi.",
-    "Android emoji ve birleşik karakter desteği."
+    "Saat çarkları parmakla kayar, bırakınca yavaşlayıp hizalanır.",
+    "Sayaç: saat, dakika ve saniye. Seçili değer köşeli kapsülde."
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-bildirim-emoji-karo/clock_app.mpy",
-      "sha256": "ee2c361ca1b179b2decaa8c1fd39ff3af10f5d1a4702f5e9a280c3dddd627325"
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-saat-carklari/clock_app.mpy",
+      "sha256": "84402eb1a58ea11097ae0ba8fa41fd4bf40b3b024d503cedd6c4d0a533ec261b"
     },
     {
       "path": "ota_release.txt",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-bildirim-emoji-karo/ota_release.txt",
-      "sha256": "0d26c1cfe41f3f553444799f5571ec1167f50b351a99d062aa1d8b8bf27779ad"
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-saat-carklari/ota_release.txt",
+      "sha256": "f12054ac37d25eeb0f6e8aea5c4db54df93b97fd5a78bdeb856d9cb70f6364ee"
     }
   ]
 }
