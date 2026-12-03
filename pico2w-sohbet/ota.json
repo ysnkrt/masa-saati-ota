@@ -1,21 +1,40 @@
 {
-  "version": "1.0.108",
-  "release_id": "20261203-saat-carklari",
+  "version": "1.0.109",
+  "release_id": "20261203-sinyal-koprusu",
   "requires": "Pico 2 W / frozen sohbet 1.0.106",
   "notes": [
-    "Saat çarkları parmakla kayar, bırakınca yavaşlayıp hizalanır.",
-    "Sayaç: saat, dakika ve saniye. Seçili değer köşeli kapsülde."
+    "Saat güncelleme ararken sinyal gidip gelir.",
+    "Sürüm notları kaydırmadan okunur.",
+    "İndirme, doğrulama ve kurulum ayrı görünür."
+  ],
+  "titles": [
+    "Sinyal Köprüsü",
+    "Tek ekranda yenilikler",
+    "Canlı kurulum"
+  ],
+  "icons": [
+    "signal",
+    "list",
+    "download"
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-saat-carklari/clock_app.mpy",
-      "sha256": "84402eb1a58ea11097ae0ba8fa41fd4bf40b3b024d503cedd6c4d0a533ec261b"
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-sinyal-koprusu/clock_app.mpy",
+      "sha256": "ada3dc49bf2211ce508059a9b370db0e7e3ec28598849b051e84d30ed8691115",
+      "size": 20326
+    },
+    {
+      "path": "ota_feature.py",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-sinyal-koprusu/ota_feature.py",
+      "sha256": "994aa44e95ebb77a003a8a5b4ef33a13c9ac9968e45300a6b6a22a482e751bb6",
+      "size": 17197
     },
     {
       "path": "ota_release.txt",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-saat-carklari/ota_release.txt",
-      "sha256": "f12054ac37d25eeb0f6e8aea5c4db54df93b97fd5a78bdeb856d9cb70f6364ee"
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-sinyal-koprusu/ota_release.txt",
+      "sha256": "5121ccd78ad121fa744319b603e9a518c53ddffd8c492d6057f91810916633ee",
+      "size": 24
     }
   ]
 }
