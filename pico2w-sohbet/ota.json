@@ -1,40 +1,28 @@
 {
-  "version": "1.0.110",
-  "release_id": "20261203-kapsul-saniye-izi",
-  "requires": "Pico 2 W / frozen sohbet 1.0.106",
+  "version": "1.0.127",
+  "release_id": "20261204-baglanti-okuyucu",
+  "requires": "Pico 2 W / frozen sohbet 106 + field 114 (paired 125)",
   "titles": [
-    "Yuvarlak seçim şeridi",
-    "Canlı saniye izi",
-    "Daha hafif indirme"
+    "Kayıtlı ağlar",
+    "Ana ekran",
+    "Paket okuyucu"
   ],
   "notes": [
-    "Tek kapsül, seçili yazı tipi ve dört komşu.",
-    "İz geriye uzar, durunca kuyruktan silinir.",
-    "Yer kontrolü ve RAM için yeniden deneme."
+    "Son ağ yoksa diğer kayıtlı ağlar denenir.",
+    "Çizim ve güncelleme öncesi bellek kullanımı azaltıldı.",
+    "Kareli zeminde beyaz çizgi tike veya ince bir soru işaretine dönüşür."
   ],
   "icons": [
-    "list",
     "signal",
+    "list",
     "download"
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-kapsul-saniye-izi/clock_app.mpy",
-      "sha256": "d966186213554922351d8e2f8aa4b8216cddc1f21e0510ebb00d0c84fe672bd9",
-      "size": 30645
-    },
-    {
-      "path": "ota_feature.py",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-kapsul-saniye-izi/ota_feature.py",
-      "sha256": "56c2c83d34f597999cdf84f9a5a2630f519435662f840b84e2a8ed2bf68cf74d",
-      "size": 232
-    },
-    {
-      "path": "ota_release.txt",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261203-kapsul-saniye-izi/ota_release.txt",
-      "sha256": "800ab6e4ac5aef170f6eee1af6d9c123595c36b896dde38473c90efccf5c28d2",
-      "size": 27
+      "size": 8115,
+      "sha256": "15af58e8074a490d7e4a7a4d8803e412770c2d383aaf0aef14626ab5a7b28933",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261204-baglanti-okuyucu/clock_app.mpy"
     }
   ]
 }
