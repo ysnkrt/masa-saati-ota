@@ -1,25 +1,22 @@
 {
-  "version": "1.0.131",
-  "release_id": "20261205-toplam-sure",
-  "requires": "Paired Pico 2 W / stable 1.0.129 or 1.0.130",
+  "version": "1.0.132",
+  "release_id": "20261205-dogru-cedil",
+  "requires": "Paired Pico 2 W / stable 129–131",
   "titles": [
-    "Toplam kalan süre",
-    "Tek ilerleme çubuğu"
+    "Türkçe yazılar"
   ],
   "notes": [
-    "İndirme, doğrulama ve kurulum birlikte hesaplanır.",
-    "Çubuk kurulum tamamlanmadan yüzde 100 olmaz."
+    "Arka ışık yazısında ş gövdesi aynı hizada, çengeli alt satırda."
   ],
   "icons": [
-    "download",
     "list"
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "size": 4080,
-      "sha256": "e046d5663a53d6d24695393b303cd7d67033feab890a86fac4fe9702afef733f",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-toplam-sure/clock_app.mpy"
+      "size": 4060,
+      "sha256": "289dd376fe0a27ae38fdea08e24f66a91e50287a9cde3905314287e6ff463ff4",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-dogru-cedil/clock_app.mpy"
     }
   ]
 }
