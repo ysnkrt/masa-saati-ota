@@ -1,16 +1,16 @@
 {
-  "version": "1.0.128",
-  "release_id": "20261204-okunakli-sure",
-  "requires": "Pico 2 W / paired 1.0.125 or 1.0.127",
+  "version": "1.0.129",
+  "release_id": "20261205-akici-tarama",
+  "requires": "Pico 2 W / paired field 125/127/128",
   "titles": [
-    "Kalan süre",
-    "Daha okunaklı yazılar",
-    "Belirgin tarama"
+    "Güncelleme ekranı",
+    "Barkod taraması",
+    "Çentik ve kalan süre"
   ],
   "notes": [
-    "İndirme çubuğunun altında tahmini kalan süre görünür.",
-    "Güncelleme ve lamba yazıları düzeltildi. Çentikteki kısa izler silindi.",
-    "Barkodun beyaz çizgisi kayarken görünür kalır."
+    "Sürüm geçişi ve yenilikler tek ekranda.",
+    "Beyaz çizgi atlamadan kayar.",
+    "Ekran geçişinde çizgi izi kalmaz. İndirmede kalan süre görünür."
   ],
   "icons": [
     "download",
@@ -20,9 +20,9 @@
   "files": [
     {
       "path": "clock_app.mpy",
-      "size": 12250,
-      "sha256": "f1fbdab3f1438fd6e4fee04f867ee225915766ef888759a3025e1e1c535cf6bc",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261204-okunakli-sure/clock_app.mpy"
+      "size": 13089,
+      "sha256": "b75c92c4d42728df9f4135f9507255855ca9fa57ec094023041d889ca70216c4",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-akici-tarama/clock_app.mpy"
     }
   ]
 }
