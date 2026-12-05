@@ -1,22 +1,28 @@
 {
-  "version": "1.0.132",
-  "release_id": "20261205-dogru-cedil",
-  "requires": "Paired Pico 2 W / stable 129–131",
+  "version": "1.0.133",
+  "release_id": "20261205-wifi-hizli-liste",
+  "requires": "Paired Pico 2 W / stable 129–132",
   "titles": [
-    "Türkçe yazılar"
+    "Hızlı Liste",
+    "Daha fazla",
+    "Baykuş bildirimi"
   ],
   "notes": [
-    "Arka ışık yazısında ş gövdesi aynı hizada, çengeli alt satırda."
+    "Küçük Wi-Fi penceresinde üç ağ, kilit ve sinyal bir arada.",
+    "Tam listede Tara üstte; ağ durumu her satırın sağında.",
+    "Yeni bir yazılım sürümü bulunduğunda Baykuş bildirim gönderir."
   ],
   "icons": [
-    "list"
+    "signal",
+    "list",
+    "download"
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "size": 4060,
-      "sha256": "289dd376fe0a27ae38fdea08e24f66a91e50287a9cde3905314287e6ff463ff4",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-dogru-cedil/clock_app.mpy"
+      "size": 7325,
+      "sha256": "080eecb778025da93777385d923e6ae3cd95509833b38d8c34770d8c37aab146",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-wifi-hizli-liste/clock_app.mpy"
     }
   ]
 }
