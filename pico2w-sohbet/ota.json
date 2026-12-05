@@ -1,16 +1,16 @@
 {
-  "version": "1.0.133",
-  "release_id": "20261205-wifi-hizli-liste",
-  "requires": "Paired Pico 2 W / stable 129–132",
+  "version": "1.0.134",
+  "release_id": "20261205-wifi-acilis",
+  "requires": "Paired Pico 2 W / stable 129–133",
   "titles": [
+    "Açılış düzeltmesi",
     "Hızlı Liste",
-    "Daha fazla",
     "Baykuş bildirimi"
   ],
   "notes": [
-    "Küçük Wi-Fi penceresinde üç ağ, kilit ve sinyal bir arada.",
-    "Tam listede Tara üstte; ağ durumu her satırın sağında.",
-    "Yeni bir yazılım sürümü bulunduğunda Baykuş bildirim gönderir."
+    "Yeni sürüm açılışta eski sürüme dönmez.",
+    "Küçük Wi-Fi penceresi ve Daha fazla ekranı yenilendi.",
+    "Yeni sürüm bulunduğunda Baykuş bir bildirim gönderir."
   ],
   "icons": [
     "signal",
@@ -20,9 +20,9 @@
   "files": [
     {
       "path": "clock_app.mpy",
-      "size": 7325,
-      "sha256": "080eecb778025da93777385d923e6ae3cd95509833b38d8c34770d8c37aab146",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-wifi-hizli-liste/clock_app.mpy"
+      "size": 7393,
+      "sha256": "4bbdf5eed9f2857ec0d94f277be5d2b19a3b368dd3c2ed7884ae9b1dcd4628e0",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-wifi-acilis/clock_app.mpy"
     }
   ]
 }
