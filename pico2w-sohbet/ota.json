@@ -1,28 +1,25 @@
 {
-  "version": "1.0.134",
-  "release_id": "20261205-wifi-acilis",
-  "requires": "Paired Pico 2 W / stable 129–133",
+  "version": "1.0.135",
+  "release_id": "20261205-wifi-ince-cizgi",
+  "requires": "Paired Pico 2 W / stable 129–134",
   "titles": [
-    "Açılış düzeltmesi",
-    "Hızlı Liste",
-    "Baykuş bildirimi"
+    "Küçük Wi-Fi penceresi",
+    "Ağ sayfaları"
   ],
   "notes": [
-    "Yeni sürüm açılışta eski sürüme dönmez.",
-    "Küçük Wi-Fi penceresi ve Daha fazla ekranı yenilendi.",
-    "Yeni sürüm bulunduğunda Baykuş bir bildirim gönderir."
+    "Yuvarlak köşeler, ince Wi-Fi simgesi; çarpı kaldırıldı.",
+    "Tek sayfada Sonraki görünmez. Tarama yalnızca Tara ile başlar."
   ],
   "icons": [
-    "signal",
     "list",
-    "download"
+    "signal"
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "size": 7393,
-      "sha256": "4bbdf5eed9f2857ec0d94f277be5d2b19a3b368dd3c2ed7884ae9b1dcd4628e0",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-wifi-acilis/clock_app.mpy"
+      "size": 8089,
+      "sha256": "4c8e1c8e07a232a85586e97c90ddee2cd6d3cfc66c4c9ee7f4ec676217625061",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-wifi-ince-cizgi/clock_app.mpy"
     }
   ]
 }
