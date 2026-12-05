@@ -1,28 +1,25 @@
 {
-  "version": "1.0.129",
-  "release_id": "20261205-akici-tarama",
-  "requires": "Pico 2 W / paired field 125/127/128",
+  "version": "1.0.130",
+  "release_id": "20261205-sabit-indirme",
+  "requires": "Paired Pico 2 W / 1.0.129",
   "titles": [
-    "Güncelleme ekranı",
-    "Barkod taraması",
-    "Çentik ve kalan süre"
+    "Sabit indirme ekranı",
+    "Okunaklı ilerleme"
   ],
   "notes": [
-    "Sürüm geçişi ve yenilikler tek ekranda.",
-    "Beyaz çizgi atlamadan kayar.",
-    "Ekran geçişinde çizgi izi kalmaz. İndirmede kalan süre görünür."
+    "Yalnızca değişen rakamlar güncellenir.",
+    "Yüzde, KB ve süre yanıp sönmez. Çubuk silinmeden dolar."
   ],
   "icons": [
     "download",
-    "list",
-    "signal"
+    "list"
   ],
   "files": [
     {
       "path": "clock_app.mpy",
-      "size": 13089,
-      "sha256": "b75c92c4d42728df9f4135f9507255855ca9fa57ec094023041d889ca70216c4",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-akici-tarama/clock_app.mpy"
+      "size": 2804,
+      "sha256": "72cd3a9e01efb6407667b07e540508824f57f79964fb269a7c0b9a3c908f9f3f",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-sabit-indirme/clock_app.mpy"
     }
   ]
 }
