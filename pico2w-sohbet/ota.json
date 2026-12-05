@@ -1,14 +1,14 @@
 {
-  "version": "1.0.130",
-  "release_id": "20261205-sabit-indirme",
-  "requires": "Paired Pico 2 W / 1.0.129",
+  "version": "1.0.131",
+  "release_id": "20261205-toplam-sure",
+  "requires": "Paired Pico 2 W / stable 1.0.129 or 1.0.130",
   "titles": [
-    "Sabit indirme ekranı",
-    "Okunaklı ilerleme"
+    "Toplam kalan süre",
+    "Tek ilerleme çubuğu"
   ],
   "notes": [
-    "Yalnızca değişen rakamlar güncellenir.",
-    "Yüzde, KB ve süre yanıp sönmez. Çubuk silinmeden dolar."
+    "İndirme, doğrulama ve kurulum birlikte hesaplanır.",
+    "Çubuk kurulum tamamlanmadan yüzde 100 olmaz."
   ],
   "icons": [
     "download",
@@ -17,9 +17,9 @@
   "files": [
     {
       "path": "clock_app.mpy",
-      "size": 2804,
-      "sha256": "72cd3a9e01efb6407667b07e540508824f57f79964fb269a7c0b9a3c908f9f3f",
-      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-sabit-indirme/clock_app.mpy"
+      "size": 4080,
+      "sha256": "e046d5663a53d6d24695393b303cd7d67033feab890a86fac4fe9702afef733f",
+      "url": "https://raw.githubusercontent.com/ysnkrt/masa-saati-ota/main/pico2w-sohbet/20261205-toplam-sure/clock_app.mpy"
     }
   ]
 }
